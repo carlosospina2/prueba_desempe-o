@@ -1,3 +1,4 @@
+global file_student
 file_student = []
 
 
@@ -45,7 +46,7 @@ def student_question():
             f"name:{date['name']}|age:{date['age']}|course:{date['course']}|state:{date['state']}")
 
 
-def search_student(busqueda, file_student):
+def search_student(busqueda):
     if not file_student:
         print("no existe")
         return True
@@ -58,7 +59,7 @@ def search_student(busqueda, file_student):
 
 
 
-def eliminate_student(name, file_student):
+def eliminate_student(name):
     for date in file_student:
         if date['name'] == name:
             file_student.remove(date)
